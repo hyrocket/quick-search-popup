@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TapTap - Quick Search",
-  "version": "1.4.9",
+  "version": "1.5.0",
   "default_locale": "en",
   "description": "__MSG_appDesc__",
   "permissions": [

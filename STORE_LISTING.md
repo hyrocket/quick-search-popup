@@ -1,6 +1,6 @@
 # 크롬 웹스토어 등록정보 초안
 
-TapTap - Quick Search · 2026-09-04 작성 / 2026-09-13 갱신 (v1.4.9 — 다국어 등록정보, 동기화 문구)
+TapTap - Quick Search · 2026-09-04 작성 / 2026-12-26 갱신 (v1.5.0 — 노트·AI용 복사·백업, 검색 기록 기기 저장, 개인정보 탭 원고)
 
 이 파일은 **확장 코드가 아니다.** 제출 ZIP 에 넣지 말 것.
 스토어 대시보드에 붙여넣을 원고를 여기서 관리한다.
@@ -17,11 +17,11 @@ TapTap - Quick Search · 2026-09-04 작성 / 2026-09-13 갱신 (v1.4.9 — 다�
 언어 선택 메뉴에 띄운다. v1.4.8 까지는 `_locales` 가 없어서 영어 한 벌뿐이었다.
 → **v1.4.9 패키지를 먼저 올려야** 12개 언어 상세 설명을 붙여넣을 수 있다.
 
-현재 게시된 등록정보(2026-09-04 확인):
-- 제목: `Quick Search Popup` ← 구 이름
-- 짧은 설명: manifest 의 `description` (132자 — **한도에 정확히 붙어 있어 여유 0자**)
-- 사용자 22명 · 별점 5.0 (2개)
-- 본문에 **"The extension is open source"** 가 있다 → 라이선스 주장을 걷어냈으므로 제거 필요
+현재 게시된 등록정보(2026-12-26 스토어 페이지에서 확인):
+- 버전 1.4.9 · 제목 `TapTap - Quick Search` · 사용자 53명 · 별점 5.0 (2개)
+- 상세 설명은 이 파일의 옛 원고가 아니라 **더 짧게 다시 쓴 글**이 올라가 있다 → 아래 3번은 그 게시본을 바탕으로 고쳤다
+- 🔒 항목과 PRIVACY 문단이 "설정은 기기에만 저장"이라고 되어 있다. 실제로는 크롬 동기화를 쓰므로 **틀린 문구** → 1.5.0 원고로 교체
+- **독일어 페이지(`hl=de`)에 스페인어 본문이 나온다** → `store_listing/de.txt` 로 교체
 
 ---
 
@@ -64,104 +64,85 @@ Double-tap Shift to search instantly from any page. Switch between Google, ChatG
 ```
 ⚡ TapTap - Quick Search — Boost Your Browsing Speed
 
-Stop switching tabs. Stop clicking the address bar.
-TapTap brings an instant search overlay to any webpage
-with a single keyboard shortcut — keeping you in the flow and
-getting you answers faster than ever.
+Stop switching tabs. Stop reaching for the address bar.
 
-Just press your shortcut → type → press Enter. Done.
+TapTap gives you instant search on any webpage with a simple keyboard shortcut, so you can stay focused and find what you need faster.
+
+Press your shortcut → type → Enter. Done.
 
 
-WHY YOU'LL LOVE IT
+WHY YOU’LL LOVE IT
 
-TapTap is designed to eliminate the small frictions
-that slow you down every day. Whether you're researching, reading,
-or working — search anything without ever leaving the page you're on.
-Over time, this adds up to a dramatically faster and more efficient
-browsing experience.
+Small interruptions add up. TapTap removes the friction between seeing something and searching for it.
+
+Whether you're researching, reading, studying, or working, you can search without breaking your flow or leaving the page you're on.
 
 
 KEY FEATURES
 
 ⚡ Instant Search Overlay
-Open a search popup on any webpage with a keyboard shortcut.
-No mouse clicks, no tab switching — just type and go.
+Open TapTap on any webpage with a keyboard shortcut. No address bar, no extra clicks — just type and search.
 
 🔍 Your Engines, Your Way
-Popular search engines are built-in and ready to use.
-More importantly, you can easily add, edit, and reorder
-any search engine you love — make it truly yours.
+Popular search engines come ready to use. Add, edit, reorder, or customize your favorites and build the search setup that works for you.
 
 📝 Auto-Fill Selected Text
-Highlight any text on a page, trigger the popup, and it fills in
-automatically. Perfect for instant lookups without retyping.
+Highlight text on any page and open TapTap. Your selection is filled in automatically for an instant lookup.
 
 🤖 AI Search Ready
-AI-powered search engines are supported out of the box — and you can
-add any engine that accepts a search URL, including the latest AI
-search tools.
+Use AI search tools alongside traditional search engines. You can also add any service that supports a search URL.
 
 🖱️ Flexible Engine Switching
-Use arrow keys or mouse wheel to cycle through your engines.
-Find the right source without lifting your hands off the keyboard.
+Switch between engines with the arrow keys or mouse wheel and choose the right source in seconds.
 
 🕐 Search History
-Your recent searches appear as you type — jump back to any
-previous query in one click.
+Recent searches appear as you type, making it easy to return to something you searched for earlier.
+
+📒 Save What You Find
+Press Note to save the selected part of a page, images included, with a link back to the source. Nothing selected? Save what you typed as a quick memo. Edit your notes later and sort them into folders.
+
+📤 Copy for AI, Back Up Anytime
+Copy your notes as Markdown with one click and paste them into ChatGPT, Claude, or any AI tool. Back up all your notes to a file and restore them whenever you need.
 
 🎨 Full Theme Control
-Six themes plus nine color palettes and a custom hex color picker
-per engine. Adapts automatically to your browser's dark mode.
+Choose from six themes, nine color palettes, and custom engine colors. TapTap can also follow your browser’s dark mode automatically.
 
 ⌨️ Custom Shortcut
-Set any trigger key combination that suits your workflow.
-Built-in conflict detection prevents clashes with browser shortcuts.
+Choose the shortcut that feels natural to you. Built-in conflict detection helps avoid clashes with browser shortcuts.
 
 🌐 13 Languages Supported
-Korean, English, Japanese, Chinese (Simplified), Chinese (Traditional),
-Spanish, French, German, Russian, Vietnamese, Malay, Thai,
-and Indonesian.
+English, Korean, Japanese, Chinese (Simplified), Chinese (Traditional), Spanish, French, German, Russian, Vietnamese, Malay, Thai, and Indonesian.
 
-☁️ Settings Follow You
-Set it up once. Your engines, themes, and shortcut ride along on
-Chrome's own sync, so every computer you sign in to is ready to go.
-
-🔒 Zero Data Collection
-No servers of mine, no analytics, no tracking. Ever. Your settings
-stay in your browser — and, if Chrome sync is on, in your own
-Google account.
+🔒 No Servers, No Tracking
+TapTap has no servers, no analytics, and no tracking. Your search history and notes stay on your device.
 
 
 CUSTOMIZATION
 
-Click the settings icon in the popup to open Settings:
-- Add, edit, and reorder your favorite search engines
-- Set a unique color theme per engine
-- Change the trigger shortcut to fit your workflow
-- Switch UI language
+Open Settings from the TapTap popup to:
+- Add, edit, and reorder search engines
+- Choose a unique color for each engine
+- Set your preferred shortcut
+- Change the interface language
 
-A "new tab" switch sits at the bottom of the popup itself, so you can
-choose whether results open in the current tab or a new one.
+You can also choose directly from the popup whether search results open in the current tab or a new one.
 
 
 PRIVACY
 
-This extension uses only the storage permission to save your
-preferences. It does not collect, transmit, or share any personal
-data. Your searches go directly to the engine you choose.
+TapTap uses the storage permission to save your settings and search history. Search history and notes stay on your device. Settings are kept in Chrome, and if Chrome sync is on, they sync between your devices through your own Google account.
 
-Those preferences are saved with Chrome's sync storage, so when you
-have Chrome sync turned on they travel between your own devices
-through your Google account. That is Chrome's sync, not a TapTap
-server — TapTap has no server at all.
+TapTap has no server, so nothing is sent to the developer. Your searches go directly to the search engine you choose. When you save a note, its images are downloaded from the sites that host them.
 
-Source code: github.com/hyrocket/quick-search-popup
+Source code:
+github.com/hyrocket/quick-search-popup
 
 
 SUPPORT
 
-Found a bug? Missing an engine? Have an idea that would make this
-better? I want to hear all of it — suggestions just as much as bugs.
+Found a bug? Want another search engine? Have an idea for TapTap?
+
+Suggestions and feedback are always welcome:
 github.com/hyrocket/quick-search-popup/issues
 ```
 
@@ -238,22 +219,14 @@ are on.` 로 바꾼 초안을 냈다가 반려됐다. 사실은 다 맞았지만
 → **다시 넣지 말 것.** 되살리려면 "빼서 반려됐다"는 실제 사례가 먼저 있어야 한다.
   (chrome:// 제약 자체는 `CLAUDE.md` 의 알려진 제약에 그대로 남아 있다)
 
-### 동기화 문구 — "로컬 저장"은 부정확했다 (2026-09-13)
+### 저장 위치 문구 (2026-12-26, v1.5.0)
 
-코드는 `chrome.storage.sync` 를 쓴다 (`options.js:1113`, `background.js:16`).
-크롬 동기화를 켠 사용자는 설정이 **본인 구글 계정을 통해 기기 사이를 오간다.**
-그런데 원고엔 `stored locally` / `No servers` 라고만 적혀 있었다 — 틀린 말이다.
-
-숨기는 대신 **강점으로 바꿨다.** 한 번 설정하면 로그인한 모든 컴퓨터에서
-그대로 쓸 수 있다는 건 실제로 편리한 기능이다.
-
-- `KEY FEATURES` 에 `☁️ Settings Follow You` 항목 추가 (🌐 다음, 🔒 앞)
-- `🔒 Zero Data Collection` → `No servers of mine` 로. "내 서버가 없다"와
-  "설정이 구글 계정에 있다"는 서로 모순이 아니다. 둘을 한 문단에서 같이 말한다
-- `PRIVACY` 에 한 문단 추가: **크롬의 동기화이지 TapTap 의 서버가 아니다**
-  (TapTap 엔 서버가 아예 없다). 심사 쪽에도 이 편이 안전하다
-- 짧은 설명(`_locales` 의 `appDesc`)엔 "로컬" 주장이 없었다 → 수정 불필요
-- 12개 번역본 전부 같이 반영됐다
+- **설정**은 `chrome.storage.sync` — 크롬 동기화를 켠 사용자는 본인 구글 계정으로 기기 사이를 오간다
+- **검색 기록과 노트**는 기기에만 저장된다 (`storage.local`, IndexedDB)
+- 노트를 저장할 때 이미지는 그 이미지가 있는 사이트에서 받는다. TapTap 서버는 없다
+- "모든 설정은 기기에만 저장"이라고 다시 쓰지 말 것
+- `🔒` 제목은 `Zero Data Collection` 에서 `No Servers, No Tracking` 으로 바꿨다.
+  개인정보 탭에서 "웹사이트 콘텐츠"를 체크하면 스토어에 그 항목이 표시되므로 "수집 없음"과 충돌해 보인다
 
 ### 다국어 번역본 — `store_listing/<언어>.txt` (2026-09-11)
 
@@ -261,18 +234,53 @@ are on.` 로 바꾼 초안을 냈다가 반려됐다. 사실은 다 맞았지만
 파일명은 웹스토어 로케일 코드다: `ko ja zh_CN zh_TW es fr de ru vi ms th id`
 
 - **정본은 영어다.** 영어를 고치면 12개 파일도 같이 고칠 것 (금지항목 16 의 About 과 같은 구조)
-- `☁️` 항목과 `PRIVACY` 의 동기화 문단은 12개 전부에 들어가 있다 (2026-09-13)
-- 번역 기준은 **2026-09-11 게시본**(사용자가 붙여준 라이브 텍스트). `NOTE` 문단은 영어 정본에서도 뺐다(위 참조)
+- 번역 기준은 **2026-12-26 에 확인한 1.4.9 게시본**이다. `📒`·`📤` 항목을 더하고 `🔒`·`PRIVACY` 를 고쳤으며 나머지 문장은 그대로다
+- 독일어만 새로 썼다 (게시본에 독일어 본문이 없었다)
 - 도입부는 직역이 아니라 언어별로 **2연타 명령형 → `Done.` 한 단어 끊기** 리듬을 살렸다
 - 팝업 안의 실제 표기에 맞췄다: `설정`/`Settings`, `새 탭`/`New tab` 스위치 이름은 `content.js` 의 `settings`/`openNewTab` 번역과 같다.
   독일어는 설정 페이지처럼 `du`, 테마는 `Designs`
 - 번역하지 않은 것: 제목 `TapTap - Quick Search`, 엔진명, URL, `Shift`/`Enter`, 권한명 `storage`
 - 짧은 설명(Overview 첫 줄)은 여기 없다 — `_locales/<언어>/messages.json` 에 있다 (위 2번)
 
-### v1.4.7 / v1.4.8 반영 여부 — 본문 수정 불필요
-드래그 선택 길이 상한(v1.4.7)과 기록 Clear 버튼 수정(v1.4.8)은
-둘 다 내부 수정이다. 원고의
-"📝 Auto-Fill Selected Text" 문구는 그대로 맞다.
+---
+
+## 개인정보 보호 관행 탭 (v1.5.0)
+
+대시보드의 Privacy practices 탭에 붙여넣는다.
+
+**Single purpose description**
+
+```
+TapTap has one purpose: to let you look something up and keep what you find while reading a web page, without leaving that page. A keyboard shortcut opens a small search box over the current page and sends the query to the search engine the user picked. The Note button in the same box saves the part of the page the user selected, or the text they typed, so they can return to it later.
+```
+
+**storage justification**
+
+```
+Saves the user's settings (search engines, theme, shortcut, language) with chrome.storage.sync, and recent searches and note options with chrome.storage.local. It is also used to pass the "open on this page" click from the toolbar popup to the current tab. Nothing is sent to the developer.
+```
+
+**Host permission justification** (`<all_urls>`)
+
+```
+1. The search box must open from a keyboard shortcut on whatever page the user is reading, so the content script has to run on all sites. It listens for the shortcut and, when the box opens, reads the current text selection to fill in the search field.
+2. When the user presses the Note button, the selected part of the page is saved on the device. The extension downloads the images in that selection from the sites that host them, so the note can be viewed offline. Those images can be on any domain, which is why access cannot be limited to specific sites.
+The extension does not save page content unless the user presses the Note button, and it never sends page content to the developer.
+```
+
+**Remote code**: `No, I am not using remote code`
+
+**Data usage**
+
+- [x] **Website content** 를 체크한다. 노트가 사용자가 고른 글·이미지·링크와 페이지 주소를 저장한다.
+  기기에만 저장해도 신고 대상이다 — 구글 [User Data FAQ](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq)
+  3번(로컬 저장도 공개해야 함)과 2번(웹페이지 내용 클리핑은 "handle" 에 해당)
+- 나머지 항목은 이번 변경으로 새로 체크할 이유가 없다. **이미 체크된 항목이 있으면 끄지 말고 먼저 확인할 것**
+  ("Web history" 는 방문 목록을 뜻한다. TapTap 은 방문 목록을 만들지 않고, 저장한 노트의 원본 주소만 남긴다)
+- 아래 세 가지 확인란은 모두 사실이다: 승인된 용도 외에 제3자에게 판매·전송하지 않음 /
+  단일 목적과 무관한 용도로 쓰지 않음 / 신용도 판단·대출에 쓰지 않음
+
+**Privacy policy URL**: `https://hyrocket.github.io/quick-search-popup/privacy.html`
 
 ---
 
@@ -299,16 +307,11 @@ are on.` 로 바꾼 초안을 냈다가 반려됐다. 사실은 다 맞았지만
 
 ---
 
-## 5. 제출 체크리스트
+## 5. 제출 체크리스트 (v1.5.0)
 
-- [ ] 로컬 테스트 전 스토어 설치본 토글 OFF (CLAUDE.md 테스트 0번)
-- [ ] `submit-v1.4.8.zip` 에 `i18n-options.js` 포함 확인 — 빠지면 설정 페이지가 통째로 깨진다
-      (v1.4.7 빌드는 폐기. Clear 버튼 버그가 들어 있다 — 절대 올리지 말 것)
-- [x] `manifest.json` 의 `description` 을 위 문안으로 바꿨는지 (커밋 `76ee0f1`)
+- [ ] `submit-v1.5.0.zip` 업로드 (대시보드에 버전 1.5.0 으로 보이는지)
+- [ ] 영어 상세 설명은 위 3번 블록, 나머지 12개 언어는 `store_listing/<언어>.txt`
+- [ ] 독일어 칸에 스페인어가 아니라 `de.txt` 가 들어갔는지
+- [ ] 개인정보 탭: 단일 목적, 권한 사유 2개, 원격 코드 없음, Website content
+- [ ] 개인정보처리방침 페이지에 검색 기록·노트 내용이 보이는지
 - [ ] 제목/설명/스크린샷이 서로 같은 이름을 쓰는지 (심사에서 어긋나면 반려)
-
-### v1.4.9 (다국어 등록정보) 추가 체크
-- [ ] `submit-v1.4.9.zip` 에 `_locales/` 13개 폴더 포함 — 빠지면 `default_locale` 때문에 로드 실패
-- [ ] 압축해제 로드 후 `chrome://extensions` 에 설명이 `__MSG_appDesc__` 로 **안** 보이는지
-- [ ] 패키지 업로드 후 대시보드 등록정보에 언어 선택 메뉴가 생겼는지
-- [ ] 언어별로 `store_listing/<언어>.txt` 붙여넣기 (영어는 위 3번 블록)

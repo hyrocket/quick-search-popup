@@ -1,100 +1,82 @@
 ⚡ TapTap - Quick Search — Layari Web Dengan Lebih Pantas
 
-Tiada lagi bertukar-tukar tab. Tiada lagi klik bar alamat.
-TapTap memaparkan kotak carian segera di atas mana-mana halaman web
-dengan satu pintasan papan kekunci sahaja — anda kekal fokus dan
-mendapat jawapan lebih pantas daripada sebelum ini.
+Tak perlu lagi membuka tab baharu atau berulang kali klik bar alamat.
 
-Tekan pintasan anda → taip → tekan Enter. Siap.
+Dengan TapTap, satu pintasan papan kekunci membuka carian terus di atas mana-mana laman web. Kekal fokus dan cari maklumat dengan lebih pantas.
 
-
-KENAPA ANDA AKAN SUKAKANNYA
-
-TapTap direka untuk menghapuskan gangguan kecil
-yang melambatkan anda setiap hari. Sama ada anda sedang membuat kajian, membaca
-atau bekerja — cari apa sahaja tanpa meninggalkan halaman yang sedang dibuka.
-Lama-kelamaan, semua itu menjadikan pengalaman melayari web jauh lebih pantas
-dan cekap.
+Tekan pintasan → taip → Enter. Selesai.
 
 
-CIRI-CIRI UTAMA
+KENAPA TAPTAP?
 
-⚡ Tetingkap Carian Segera
-Buka tetingkap carian di mana-mana halaman web dengan pintasan papan kekunci.
-Tiada klik tetikus, tiada tukar tab — taip dan terus cari.
+Gangguan kecil ketika melayari web boleh mengambil banyak masa apabila berlaku berulang kali.
 
-🔍 Enjin Carian Ikut Cara Anda
-Enjin carian popular sudah terbina dalam dan sedia digunakan.
-Lebih penting lagi, anda boleh menambah, mengedit dan menyusun semula
-mana-mana enjin carian kegemaran anda dengan mudah — jadikan ia benar-benar milik anda.
+TapTap mengurangkan langkah yang tidak perlu ketika membuat penyelidikan, membaca, belajar atau bekerja. Cari apa sahaja tanpa meninggalkan halaman semasa.
 
-📝 Isi Automatik Teks Dipilih
-Serlahkan mana-mana teks pada halaman, buka tetingkap carian, dan teks itu
-diisi secara automatik. Sesuai untuk carian pantas tanpa menaip semula.
+
+CIRI UTAMA
+
+⚡ Carian Segera
+Buka TapTap pada mana-mana halaman dengan pintasan papan kekunci. Tiada tab baharu dan tiada bar alamat diperlukan.
+
+🔍 Enjin Carian Mengikut Pilihan Anda
+Enjin carian popular tersedia secara terbina dalam. Tambah, edit dan susun semula enjin kegemaran mengikut cara anda sendiri.
+
+📝 Teks Dipilih Diisi Secara Automatik
+Pilih teks pada halaman dan buka TapTap. Teks tersebut terus dimasukkan ke dalam ruang carian.
 
 🤖 Sedia untuk Carian AI
-Enjin carian berkuasa AI disokong terus — dan anda boleh menambah
-mana-mana enjin yang menerima URL carian, termasuk alat carian AI terkini.
+Gunakan enjin carian biasa serta perkhidmatan carian AI. Anda juga boleh menambah mana-mana perkhidmatan yang menyokong URL carian.
 
-🖱️ Tukar Enjin dengan Fleksibel
-Gunakan kekunci anak panah atau roda tetikus untuk bertukar antara enjin.
-Cari sumber yang tepat tanpa mengangkat tangan dari papan kekunci.
+🖱️ Tukar Enjin Dengan Pantas
+Gunakan kekunci anak panah atau roda tetikus untuk bertukar antara enjin carian dengan cepat.
 
 🕐 Sejarah Carian
-Carian terkini anda muncul semasa anda menaip — kembali ke
-mana-mana carian sebelumnya dengan satu klik.
+Carian terkini muncul semasa anda menaip supaya mudah kembali kepada carian terdahulu.
 
-🎨 Kawalan Tema Penuh
-Enam tema, sembilan palet warna dan pemilih warna hex tersuai
-untuk setiap enjin. Menyesuaikan diri secara automatik dengan mod gelap pelayar anda.
+📒 Simpan Apa yang Anda Temui
+Tekan Nota untuk menyimpan bahagian halaman yang dipilih, berserta imej dan pautan ke sumbernya. Tiada apa-apa dipilih? Simpan teks yang anda taip sebagai memo ringkas. Kemudian, sunting nota anda dan susun dalam folder.
+
+📤 Salin untuk AI, Sandarkan Bila-bila Masa
+Salin nota anda sebagai Markdown dengan satu klik dan tampalkannya ke dalam ChatGPT, Claude atau alat AI lain. Sandarkan semua nota ke dalam satu fail dan pulihkannya apabila diperlukan.
+
+🎨 Pilihan Tema Lengkap
+Enam tema, sembilan palet warna dan warna tersuai bagi setiap enjin carian. TapTap juga boleh mengikuti mod gelap pelayar secara automatik.
 
 ⌨️ Pintasan Tersuai
-Tetapkan sebarang gabungan kekunci pencetus yang sesuai dengan cara kerja anda.
-Pengesanan konflik terbina dalam mengelakkan pertembungan dengan pintasan pelayar.
+Pilih kombinasi kekunci yang paling sesuai dengan cara anda bekerja. TapTap turut mengesan konflik dengan pintasan pelayar.
 
 🌐 Menyokong 13 Bahasa
-Bahasa Korea, Inggeris, Jepun, Cina (Ringkas), Cina (Tradisional),
-Sepanyol, Perancis, Jerman, Rusia, Vietnam, Melayu, Thai
-dan Indonesia.
+Bahasa Melayu, Inggeris, Korea, Jepun, Cina Ringkas, Cina Tradisional, Sepanyol, Perancis, Jerman, Rusia, Vietnam, Thai dan Indonesia.
 
-☁️ Tetapan Mengikut Anda
-Sediakan sekali sahaja. Enjin, tema dan pintasan anda menumpang penyegerakan
-Chrome sendiri, jadi setiap komputer yang anda log masuk sudah pun sedia.
-
-🔒 Sifar Pengumpulan Data
-Tiada pelayan saya, tiada analitik, tiada penjejakan. Tidak sekali-kali.
-Tetapan anda kekal dalam pelayar anda — dan, jika penyegerakan Chrome
-dihidupkan, dalam akaun Google anda sendiri.
+🔒 Tiada Pelayan, Tiada Penjejakan
+TapTap tidak mempunyai pelayan, analitik atau penjejakan. Sejarah carian dan nota anda kekal pada peranti anda.
 
 
 PENYESUAIAN
 
-Klik ikon tetapan dalam tetingkap carian untuk membuka Tetapan:
-- Tambah, edit dan susun semula enjin carian kegemaran anda
-- Tetapkan tema warna tersendiri untuk setiap enjin
-- Tukar pintasan pencetus mengikut cara kerja anda
-- Tukar bahasa antara muka
+Dalam Settings, anda boleh:
+- menambah, mengedit dan menyusun enjin carian
+- memilih warna tersendiri untuk setiap enjin
+- menukar pintasan papan kekunci
+- menukar bahasa antara muka
 
-Suis "Tab baharu" terletak di bahagian bawah tetingkap carian, jadi anda
-boleh memilih sama ada hasil dibuka dalam tab semasa atau tab baharu.
+Anda juga boleh memilih terus dari popup sama ada hasil carian dibuka pada tab semasa atau tab baharu.
 
 
 PRIVASI
 
-Sambungan ini hanya menggunakan kebenaran storage untuk menyimpan
-tetapan anda. Ia tidak mengumpul, menghantar atau berkongsi
-sebarang data peribadi. Carian anda terus dihantar ke enjin carian pilihan anda.
+TapTap menggunakan kebenaran storage untuk menyimpan tetapan dan sejarah carian anda. Sejarah carian dan nota kekal pada peranti anda. Tetapan disimpan dalam Chrome dan, jika penyegerakan Chrome dihidupkan, disegerakkan antara peranti anda melalui akaun Google anda sendiri.
 
-Tetapan itu disimpan dalam storan sync Chrome, jadi apabila penyegerakan
-Chrome dihidupkan, ia berpindah antara peranti anda sendiri melalui akaun
-Google anda. Itu penyegerakan Chrome, bukan pelayan TapTap — TapTap
-langsung tiada pelayan.
+TapTap tidak mempunyai pelayan, jadi tiada data dihantar kepada pembangun. Carian dihantar terus kepada enjin carian yang anda pilih. Apabila anda menyimpan nota, imejnya dimuat turun daripada laman web yang mengehoskannya.
 
-Kod sumber: github.com/hyrocket/quick-search-popup
+Kod sumber:
+github.com/hyrocket/quick-search-popup
 
 
 SOKONGAN
 
-Jumpa pepijat? Enjin carian yang anda mahu tiada? Ada idea untuk menjadikannya lebih baik?
-Saya mahu dengar semuanya — cadangan sama pentingnya dengan laporan pepijat.
+Jumpa pepijat? Mahu enjin carian tambahan? Ada idea untuk menjadikan TapTap lebih baik?
+
+Kongsi maklum balas di:
 github.com/hyrocket/quick-search-popup/issues

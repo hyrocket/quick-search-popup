@@ -1,102 +1,82 @@
-⚡ TapTap - Quick Search — Jelajahi Web Lebih Cepat
+⚡ TapTap - Quick Search — Browsing Lebih Cepat
 
-Tak perlu lagi pindah-pindah tab. Tak perlu lagi mengeklik bilah alamat.
-TapTap menghadirkan kotak pencarian instan di atas halaman web mana pun
-hanya dengan satu pintasan keyboard — Anda tetap fokus dan
-mendapat jawaban lebih cepat dari sebelumnya.
+Tak perlu lagi membuka tab baru atau berulang kali mengeklik address bar.
 
-Tekan pintasan → ketik → tekan Enter. Selesai.
+Dengan TapTap, cukup gunakan shortcut keyboard untuk membuka pencarian langsung di atas halaman apa pun. Tetap fokus dan temukan informasi lebih cepat.
+
+Tekan shortcut → ketik → Enter. Selesai.
 
 
-KENAPA ANDA AKAN MENYUKAINYA
+KENAPA TAPTAP?
 
-TapTap dirancang untuk menghilangkan hambatan-hambatan kecil
-yang memperlambat Anda setiap hari. Saat riset, membaca,
-atau bekerja — cari apa saja tanpa meninggalkan halaman yang sedang Anda buka.
-Lama-kelamaan, semua itu membuat pengalaman menjelajah web
-jauh lebih cepat dan efisien.
+Gangguan kecil saat browsing bisa memakan banyak waktu jika terus berulang.
+
+TapTap menghilangkan langkah-langkah yang tidak perlu saat bekerja, membaca, belajar, atau melakukan riset. Cari apa pun tanpa meninggalkan halaman yang sedang dibuka.
 
 
 FITUR UTAMA
 
-⚡ Pencarian Instan di Atas Halaman
-Buka jendela pencarian di halaman web mana pun dengan pintasan keyboard.
-Tanpa klik mouse, tanpa pindah tab — ketik dan langsung cari.
+⚡ Pencarian Instan
+Buka TapTap dari halaman apa pun dengan shortcut keyboard. Tanpa tab baru dan tanpa perlu membuka address bar.
 
-🔍 Mesin Pencari Sesuai Selera Anda
-Mesin pencari populer sudah tersedia dan siap dipakai.
-Lebih dari itu, Anda bisa dengan mudah menambah, mengedit, dan mengurutkan ulang
-mesin pencari favorit Anda — jadikan benar-benar milik Anda.
+🔍 Mesin Pencari Sesuai Pilihanmu
+Mesin pencari populer sudah tersedia. Tambahkan, edit, dan atur ulang mesin pencari favorit sesuai kebutuhanmu.
 
-📝 Isi Otomatis dari Teks yang Dipilih
-Sorot teks apa pun di halaman, buka jendela pencarian, dan teks itu terisi
-otomatis. Cocok untuk mencari cepat tanpa mengetik ulang.
+📝 Teks Terpilih Otomatis
+Sorot teks di halaman lalu buka TapTap. Teks tersebut langsung masuk ke kolom pencarian.
 
 🤖 Siap untuk Pencarian AI
-Mesin pencari berbasis AI langsung didukung — dan Anda bisa menambahkan
-mesin apa pun yang menerima URL pencarian, termasuk alat pencarian AI terbaru.
+Gunakan mesin pencari biasa maupun layanan pencarian berbasis AI. Kamu juga bisa menambahkan layanan lain yang mendukung URL pencarian.
 
-🖱️ Ganti Mesin dengan Fleksibel
-Gunakan tombol panah atau roda mouse untuk berpindah antar mesin pencari.
-Temukan sumber yang tepat tanpa melepas tangan dari keyboard.
+🖱️ Beralih Mesin dengan Cepat
+Gunakan tombol panah atau scroll mouse untuk berpindah mesin pencari dengan cepat.
 
 🕐 Riwayat Pencarian
-Pencarian terbaru muncul saat Anda mengetik — kembali ke
-pencarian sebelumnya dengan sekali klik.
+Pencarian terbaru muncul saat kamu mengetik sehingga mudah kembali ke pencarian sebelumnya.
 
-🎨 Kendali Penuh atas Tema
-Enam tema, sembilan palet warna, dan pemilih warna hex khusus
-untuk setiap mesin. Otomatis menyesuaikan dengan mode gelap browser Anda.
+📒 Simpan yang Kamu Temukan
+Tekan Catatan untuk menyimpan bagian halaman yang dipilih, lengkap dengan gambar dan tautan ke sumbernya. Tidak ada yang dipilih? Simpan teks yang kamu ketik sebagai memo singkat. Setelah itu, edit catatanmu dan atur ke dalam folder.
 
-⌨️ Pintasan Kustom
-Atur kombinasi tombol pemicu yang sesuai dengan cara kerja Anda.
-Deteksi konflik bawaan mencegah bentrok dengan pintasan browser.
+📤 Salin untuk AI, Cadangkan Kapan Saja
+Salin catatanmu sebagai Markdown dengan satu klik, lalu tempelkan ke ChatGPT, Claude, atau alat AI lainnya. Cadangkan semua catatan ke dalam file dan pulihkan saat dibutuhkan.
+
+🎨 Tema yang Fleksibel
+Pilih dari enam tema, sembilan palet warna, dan warna khusus untuk setiap mesin pencari. TapTap juga dapat mengikuti dark mode browser secara otomatis.
+
+⌨️ Shortcut Kustom
+Pilih kombinasi tombol yang paling nyaman. TapTap juga mendeteksi konflik dengan shortcut browser.
 
 🌐 Mendukung 13 Bahasa
-Korea, Inggris, Jepang, Tionghoa (Sederhana), Tionghoa (Tradisional),
-Spanyol, Prancis, Jerman, Rusia, Vietnam, Melayu, Thai,
-dan Indonesia.
+Bahasa Indonesia, Inggris, Korea, Jepang, Mandarin Sederhana, Mandarin Tradisional, Spanyol, Prancis, Jerman, Rusia, Vietnam, Melayu, dan Thailand.
 
-☁️ Pengaturan Ikut ke Mana Saja
-Atur sekali saja. Mesin pencari, tema, dan pintasan Anda ikut lewat
-sinkronisasi bawaan Chrome, jadi setiap komputer tempat Anda masuk sudah
-siap pakai.
-
-🔒 Tanpa Pengumpulan Data
-Tanpa server saya, tanpa analitik, tanpa pelacakan. Selamanya. Pengaturan
-Anda tetap di peramban — dan, jika sinkronisasi Chrome aktif, di akun
-Google Anda sendiri.
+🔒 Tanpa Server, Tanpa Pelacakan
+TapTap tidak memiliki server, analytics, atau tracking. Riwayat pencarian dan catatanmu tetap berada di perangkatmu.
 
 
-PENYESUAIAN
+KUSTOMISASI
 
-Klik ikon pengaturan di jendela pencarian untuk membuka Pengaturan:
-- Tambah, edit, dan urutkan ulang mesin pencari favorit Anda
-- Atur tema warna tersendiri untuk setiap mesin
-- Ubah pintasan pemicu sesuai cara kerja Anda
-- Ganti bahasa antarmuka
+Di halaman Settings, kamu dapat:
+- menambah, mengedit, dan mengurutkan mesin pencari
+- memilih warna khusus untuk setiap mesin
+- mengubah shortcut
+- mengganti bahasa antarmuka
 
-Sakelar "Tab baru" ada di bagian bawah jendela pencarian, jadi Anda bisa
-memilih apakah hasil dibuka di tab saat ini atau di tab baru.
+Kamu juga dapat memilih langsung dari popup apakah hasil pencarian dibuka di tab yang sama atau tab baru.
 
 
 PRIVASI
 
-Ekstensi ini hanya menggunakan izin storage untuk menyimpan
-preferensi Anda. Ekstensi ini tidak mengumpulkan, mengirim,
-atau membagikan data pribadi apa pun. Pencarian Anda langsung dikirim
-ke mesin pencari yang Anda pilih.
+TapTap menggunakan izin storage untuk menyimpan pengaturan dan riwayat pencarianmu. Riwayat pencarian dan catatan tetap berada di perangkatmu. Pengaturan disimpan di Chrome dan, jika sinkronisasi Chrome aktif, disinkronkan antarperangkat melalui akun Google milikmu sendiri.
 
-Preferensi itu disimpan di penyimpanan sync Chrome, jadi bila sinkronisasi
-Chrome aktif, preferensi berpindah antar perangkat Anda sendiri melalui akun
-Google Anda. Itu sinkronisasi Chrome, bukan server TapTap — TapTap sama
-sekali tidak punya server.
+TapTap tidak memiliki server, jadi tidak ada data yang dikirim ke developer. Pencarian langsung dikirim ke mesin pencari yang kamu pilih. Saat kamu menyimpan catatan, gambarnya diunduh dari situs yang menampungnya.
 
-Kode sumber: github.com/hyrocket/quick-search-popup
+Source code:
+github.com/hyrocket/quick-search-popup
 
 
 DUKUNGAN
 
-Menemukan bug? Mesin pencari yang Anda cari tidak ada? Punya ide agar lebih baik?
-Saya ingin mendengar semuanya — saran sama pentingnya dengan laporan bug.
+Menemukan bug? Ada mesin pencari yang belum tersedia? Punya ide untuk TapTap?
+
+Kirim saran atau masukan di:
 github.com/hyrocket/quick-search-popup/issues

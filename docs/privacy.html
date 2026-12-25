@@ -46,8 +46,9 @@
     <li>Search queries entered in the popup</li>
     <li>Keystrokes or user activity</li>
     <li>Location data</li>
-    <li>Any data from the web pages you visit — except the part you choose to save with
-        the <strong>Note</strong> button, which stays on your device (see below)</li>
+    <li>Any data from the web pages you visit — except the text you have
+        selected when you open the popup, which fills in the search box, and the part you save
+        with the <strong>Note</strong> button, which stays on your device (see below)</li>
   </ul>
 
   <h2>Settings (Synced by Chrome)</h2>
@@ -83,7 +84,7 @@
   <h2>Notes</h2>
   <p>
     When you select text on a page and press <strong>Note</strong> in the popup,
-    the selected part (text, links and images) and the page address are saved in the
+    the selected part (text, links and images) and the page's title and address are saved in the
     extension's own database (IndexedDB) <strong>on your device only</strong>.
     Nothing is saved unless you press the button.
   </p>
@@ -121,7 +122,8 @@
       <strong>Host permissions (&lt;all_urls&gt;)</strong> — Required to display
       the search popup overlay on any webpage you visit, and to download the images
       in a selection you save with the Note button.
-      The extension does not read page content unless you press Note, and never transmits it.
+      The extension reads only the text you have selected, to fill in the search box, and
+      the selection you save with Note. It never sends page content to us.
     </li>
   </ul>
 

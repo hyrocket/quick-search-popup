@@ -1,100 +1,82 @@
-⚡ TapTap - Quick Search — Lướt web nhanh hơn
+⚡ TapTap - Quick Search — Duyệt web nhanh hơn, tìm kiếm tức thì
 
-Không còn chuyển tab qua lại. Không còn bấm vào thanh địa chỉ.
-TapTap mở ô tìm kiếm tức thì ngay trên mọi trang web
-chỉ với một phím tắt — giúp bạn giữ mạch làm việc và
-tìm ra câu trả lời nhanh hơn bao giờ hết.
+Không cần mở tab mới. Không cần liên tục bấm vào thanh địa chỉ.
 
-Nhấn phím tắt → gõ → nhấn Enter. Xong.
+TapTap mở ngay một ô tìm kiếm trên bất kỳ trang web nào chỉ bằng phím tắt. Bạn có thể tiếp tục tập trung vào nội dung đang xem và tìm thông tin nhanh hơn.
+
+Nhấn phím tắt → nhập → Enter. Xong.
 
 
-VÌ SAO BẠN SẼ THÍCH
+VÌ SAO BẠN SẼ THÍCH TAPTAP?
 
-TapTap được tạo ra để loại bỏ những phiền toái nhỏ
-làm bạn chậm lại mỗi ngày. Dù bạn đang tra cứu, đọc
-hay làm việc — hãy tìm kiếm mọi thứ mà không phải rời khỏi trang đang xem.
-Lâu dần, những khoảnh khắc ấy cộng lại thành trải nghiệm duyệt web
-nhanh và hiệu quả hơn hẳn.
+Những thao tác nhỏ lặp đi lặp lại mỗi ngày có thể làm gián đoạn công việc nhiều hơn bạn nghĩ.
+
+TapTap giúp việc tìm kiếm trong lúc đọc, học, nghiên cứu hoặc làm việc trở nên nhanh và liền mạch hơn mà không cần rời khỏi trang hiện tại.
 
 
 TÍNH NĂNG CHÍNH
 
-⚡ Ô tìm kiếm hiện ngay
-Mở cửa sổ tìm kiếm trên mọi trang web bằng một phím tắt.
-Không cần bấm chuột, không cần chuyển tab — cứ gõ là tìm.
+⚡ Tìm kiếm tức thì
+Mở TapTap trên bất kỳ trang nào bằng phím tắt. Không cần tab mới, không cần thanh địa chỉ.
 
 🔍 Công cụ tìm kiếm theo cách của bạn
-Các công cụ tìm kiếm phổ biến đã có sẵn, dùng được ngay.
-Quan trọng hơn, bạn có thể dễ dàng thêm, sửa và sắp xếp lại
-bất kỳ công cụ tìm kiếm nào bạn thích — biến nó thành của riêng bạn.
+Các công cụ phổ biến đã được tích hợp sẵn. Bạn có thể thêm, chỉnh sửa và sắp xếp lại các công cụ yêu thích.
 
-📝 Tự điền văn bản đã chọn
-Bôi đen đoạn văn bản trên trang, mở cửa sổ tìm kiếm — nội dung được
-điền sẵn tự động. Tra cứu tức thì mà không phải gõ lại.
+📝 Tự động điền văn bản đã chọn
+Bôi đen nội dung trên trang rồi mở TapTap. Văn bản sẽ tự động xuất hiện trong ô tìm kiếm.
 
 🤖 Sẵn sàng cho tìm kiếm AI
-Hỗ trợ sẵn các công cụ tìm kiếm AI — và bạn có thể thêm bất kỳ công cụ nào
-nhận URL tìm kiếm, kể cả những công cụ tìm kiếm AI mới nhất.
+Sử dụng cả công cụ tìm kiếm truyền thống và các dịch vụ tìm kiếm AI. Bạn cũng có thể thêm bất kỳ dịch vụ nào hỗ trợ URL tìm kiếm.
 
-🖱️ Chuyển công cụ linh hoạt
-Dùng phím mũi tên hoặc con lăn chuột để chuyển giữa các công cụ tìm kiếm.
-Tìm đúng nguồn mà không cần rời tay khỏi bàn phím.
+🖱️ Chuyển công cụ nhanh chóng
+Dùng phím mũi tên hoặc con lăn chuột để chuyển giữa các công cụ tìm kiếm chỉ trong tích tắc.
 
 🕐 Lịch sử tìm kiếm
-Các tìm kiếm gần đây hiện ra ngay khi bạn gõ — quay lại
-bất kỳ tìm kiếm nào chỉ với một cú nhấp.
+Các tìm kiếm gần đây xuất hiện khi bạn nhập để bạn có thể nhanh chóng quay lại truy vấn trước đó.
 
-🎨 Toàn quyền tùy chỉnh chủ đề
-Sáu chủ đề, chín bảng màu và bộ chọn màu HEX riêng
-cho từng công cụ. Tự động theo chế độ tối của trình duyệt.
+📒 Lưu lại những gì bạn tìm thấy
+Bấm Ghi chú để lưu phần đã chọn trên trang, kèm hình ảnh và liên kết đến nguồn. Chưa chọn gì? Hãy lưu nội dung bạn vừa nhập thành ghi chú nhanh. Sau đó bạn có thể sửa ghi chú và sắp xếp vào thư mục.
 
-⌨️ Tùy chỉnh phím tắt
-Đặt bất kỳ tổ hợp phím nào hợp với cách làm việc của bạn.
-Tính năng phát hiện xung đột giúp tránh trùng với phím tắt của trình duyệt.
+📤 Sao chép cho AI, sao lưu bất cứ lúc nào
+Sao chép ghi chú dưới dạng Markdown chỉ với một cú nhấp rồi dán vào ChatGPT, Claude hoặc công cụ AI khác. Sao lưu toàn bộ ghi chú vào một tệp và khôi phục khi cần.
+
+🎨 Tùy chỉnh giao diện
+Sáu giao diện, chín bảng màu và màu riêng cho từng công cụ tìm kiếm. TapTap cũng có thể tự động theo chế độ tối của trình duyệt.
+
+⌨️ Phím tắt tùy chỉnh
+Chọn tổ hợp phím phù hợp với cách bạn làm việc. TapTap sẽ phát hiện các xung đột với phím tắt của trình duyệt.
 
 🌐 Hỗ trợ 13 ngôn ngữ
-Tiếng Hàn, tiếng Anh, tiếng Nhật, tiếng Trung (Giản thể), tiếng Trung (Phồn thể),
-tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức, tiếng Nga, tiếng Việt, tiếng Mã Lai,
-tiếng Thái và tiếng Indonesia.
+Tiếng Việt, tiếng Anh, tiếng Hàn, tiếng Nhật, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức, tiếng Nga, tiếng Mã Lai, tiếng Thái và tiếng Indonesia.
 
-☁️ Cài đặt đi theo bạn
-Chỉ cần thiết lập một lần. Công cụ, chủ đề và phím tắt đi cùng tính năng
-đồng bộ sẵn có của Chrome, nên máy nào bạn đăng nhập cũng đã sẵn sàng.
-
-🔒 Không thu thập dữ liệu
-Không máy chủ của tôi, không phân tích, không theo dõi. Mãi mãi. Cài đặt
-của bạn nằm trong trình duyệt — và nếu bật đồng bộ Chrome thì nằm trong
-tài khoản Google của chính bạn.
+🔒 Không máy chủ, không theo dõi
+TapTap không có máy chủ, không phân tích và không theo dõi. Lịch sử tìm kiếm và ghi chú chỉ nằm trên thiết bị của bạn.
 
 
 TÙY CHỈNH
 
-Nhấp vào biểu tượng cài đặt trong cửa sổ tìm kiếm để mở Cài đặt:
-- Thêm, sửa và sắp xếp các công cụ tìm kiếm yêu thích
-- Đặt màu chủ đề riêng cho từng công cụ
-- Đổi phím tắt kích hoạt cho hợp với cách làm việc
-- Đổi ngôn ngữ giao diện
+Trong Settings, bạn có thể:
+- thêm, chỉnh sửa và sắp xếp công cụ tìm kiếm
+- chọn màu riêng cho từng công cụ
+- thay đổi phím tắt
+- đổi ngôn ngữ giao diện
 
-Ngay dưới cửa sổ tìm kiếm có công tắc "Tab mới" để bạn chọn
-mở kết quả trong tab hiện tại hay trong tab mới.
+Bạn cũng có thể chọn ngay trong TapTap để mở kết quả ở tab hiện tại hoặc tab mới.
 
 
 QUYỀN RIÊNG TƯ
 
-Tiện ích này chỉ dùng quyền storage để lưu cài đặt của bạn.
-Không thu thập, truyền đi hay chia sẻ bất kỳ dữ liệu cá nhân nào.
-Nội dung tìm kiếm được gửi thẳng đến công cụ tìm kiếm bạn chọn.
+TapTap sử dụng quyền storage để lưu cài đặt và lịch sử tìm kiếm của bạn. Lịch sử tìm kiếm và ghi chú chỉ nằm trên thiết bị của bạn. Cài đặt được lưu trong Chrome và nếu bạn bật tính năng đồng bộ hóa của Chrome, chúng sẽ được đồng bộ giữa các thiết bị qua chính tài khoản Google của bạn.
 
-Cài đặt được lưu trong bộ nhớ sync của Chrome, nên khi bạn bật đồng bộ
-Chrome, chúng di chuyển giữa các thiết bị của chính bạn qua tài khoản Google.
-Đó là đồng bộ của Chrome, không phải máy chủ TapTap — TapTap không có
-máy chủ nào cả.
+TapTap không có máy chủ nên không có dữ liệu nào được gửi đến nhà phát triển. Nội dung tìm kiếm được gửi trực tiếp tới công cụ tìm kiếm mà bạn chọn. Khi bạn lưu ghi chú, hình ảnh được tải xuống từ trang web lưu trữ chúng.
 
-Mã nguồn: github.com/hyrocket/quick-search-popup
+Mã nguồn:
+github.com/hyrocket/quick-search-popup
 
 
 HỖ TRỢ
 
-Bạn phát hiện lỗi? Thiếu công cụ tìm kiếm bạn cần? Có ý tưởng giúp nó tốt hơn?
-Tôi muốn nghe tất cả — góp ý cũng quý như báo lỗi.
+Phát hiện lỗi? Thiếu công cụ tìm kiếm? Có ý tưởng giúp TapTap tốt hơn?
+
+Gửi góp ý tại:
 github.com/hyrocket/quick-search-popup/issues

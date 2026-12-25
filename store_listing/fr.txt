@@ -1,102 +1,82 @@
-⚡ TapTap - Quick Search — Naviguez plus vite
+⚡ TapTap - Quick Search — Accélérez votre navigation
 
-Fini les allers-retours entre onglets. Fini les clics dans la barre d'adresse.
-TapTap affiche une recherche instantanée par-dessus n'importe quelle page
-avec un simple raccourci clavier — vous restez dans le flow et
-obtenez vos réponses plus vite que jamais.
+Plus besoin d’ouvrir un nouvel onglet ou de cliquer sans cesse dans la barre d’adresse.
 
-Appuyez sur votre raccourci → tapez → Entrée. C'est tout.
+Avec TapTap, un simple raccourci clavier affiche instantanément une barre de recherche sur n’importe quelle page. Restez concentré et trouvez ce qu’il vous faut plus rapidement.
 
-
-POURQUOI VOUS ALLEZ L'ADORER
-
-TapTap est conçu pour éliminer ces petites frictions
-qui vous ralentissent chaque jour. Que vous fassiez des recherches, lisiez
-ou travailliez, cherchez n'importe quoi sans jamais quitter la page.
-À la longue, votre navigation devient nettement plus rapide
-et plus efficace.
+Raccourci → saisissez → Entrée. C’est fait.
 
 
-FONCTIONNALITÉS CLÉS
+POURQUOI UTILISER TAPTAP ?
 
-⚡ Recherche instantanée en surimpression
-Ouvrez une fenêtre de recherche sur n'importe quelle page avec un raccourci clavier.
-Pas de clic, pas de changement d'onglet — tapez et c'est parti.
+Les petites interruptions répétées finissent par faire perdre beaucoup de temps.
+
+TapTap simplifie la recherche lorsque vous travaillez, lisez, étudiez ou explorez le Web. Recherchez ce que vous voulez sans quitter la page en cours.
+
+
+FONCTIONNALITÉS
+
+⚡ Recherche instantanée
+Ouvrez TapTap sur n’importe quelle page avec un raccourci clavier. Pas besoin de nouvel onglet ni de barre d’adresse.
 
 🔍 Vos moteurs, à votre façon
-Les moteurs de recherche populaires sont intégrés et prêts à l'emploi.
-Surtout, vous pouvez facilement ajouter, modifier et réorganiser
-tous les moteurs que vous aimez — pour un outil vraiment à vous.
+Les principaux moteurs sont prêts à l’emploi. Ajoutez, modifiez et réorganisez ceux que vous utilisez pour créer votre propre environnement de recherche.
 
-📝 Remplissage automatique du texte sélectionné
-Surlignez du texte sur une page, ouvrez la fenêtre : il est saisi
-automatiquement. Idéal pour une recherche immédiate sans retaper.
+📝 Texte sélectionné automatiquement
+Sélectionnez du texte sur une page puis ouvrez TapTap : votre sélection apparaît automatiquement dans le champ de recherche.
 
 🤖 Prêt pour la recherche IA
-Les moteurs de recherche IA sont pris en charge d'emblée — et vous pouvez
-ajouter tout moteur qui accepte une URL de recherche, y compris les derniers
-outils de recherche IA.
+Utilisez des moteurs classiques ou des services de recherche basés sur l’IA. Vous pouvez également ajouter tout service compatible avec une URL de recherche.
 
-🖱️ Changement de moteur flexible
-Utilisez les flèches ou la molette de la souris pour passer d'un moteur à l'autre.
-Trouvez la bonne source sans lâcher le clavier.
+🖱️ Changez de moteur instantanément
+Passez d’un moteur à l’autre avec les flèches du clavier ou la molette de la souris.
 
 🕐 Historique de recherche
-Vos recherches récentes s'affichent pendant la saisie — retrouvez
-une recherche précédente en un clic.
+Vos recherches récentes apparaissent pendant la saisie afin de retrouver rapidement une recherche précédente.
 
-🎨 Contrôle total des thèmes
-Six thèmes, neuf palettes de couleurs et un sélecteur de couleur hexadécimale
-pour chaque moteur. S'adapte automatiquement au mode sombre du navigateur.
+📒 Gardez ce que vous trouvez
+Appuyez sur Note pour enregistrer la partie sélectionnée de la page, images comprises, avec un lien vers la source. Rien de sélectionné ? Enregistrez votre saisie comme mémo rapide. Vous pouvez ensuite modifier vos notes et les classer dans des dossiers.
 
-⌨️ Raccourci personnalisable
-Choisissez la combinaison de touches qui convient à votre façon de travailler.
-La détection de conflits intégrée évite les collisions avec les raccourcis du navigateur.
+📤 Copier pour l’IA, sauvegarder à tout moment
+Copiez vos notes en Markdown d’un clic et collez-les dans ChatGPT, Claude ou un autre outil d’IA. Sauvegardez toutes vos notes dans un fichier et restaurez-les quand vous en avez besoin.
 
-🌐 13 langues prises en charge
-Coréen, anglais, japonais, chinois (simplifié), chinois (traditionnel),
-espagnol, français, allemand, russe, vietnamien, malais, thaï
-et indonésien.
+🎨 Personnalisation complète
+Six thèmes, neuf palettes de couleurs et une couleur personnalisée pour chaque moteur. TapTap peut également suivre automatiquement le mode sombre du navigateur.
 
-☁️ Vos réglages vous suivent
-Un seul réglage, une seule fois. Vos moteurs, vos thèmes et votre raccourci
-voyagent avec la synchronisation propre à Chrome : chaque ordinateur où vous
-vous connectez est déjà prêt.
+⌨️ Raccourci personnalisé
+Choisissez la combinaison de touches qui correspond à votre façon de travailler. TapTap détecte les conflits avec les raccourcis du navigateur.
 
-🔒 Aucune collecte de données
-Aucun serveur de ma part, pas d'analyse, pas de pistage. Jamais. Vos réglages
-restent dans votre navigateur — et, si la synchronisation Chrome est activée,
-dans votre propre compte Google.
+🌐 13 langues disponibles
+Français, anglais, coréen, japonais, chinois simplifié, chinois traditionnel, espagnol, allemand, russe, vietnamien, malais, thaï et indonésien.
+
+🔒 Aucun serveur, aucun suivi
+TapTap n’a ni serveur, ni outil d’analyse, ni suivi. Votre historique de recherche et vos notes restent sur votre appareil.
 
 
 PERSONNALISATION
 
-Cliquez sur l'icône des paramètres dans la fenêtre pour ouvrir les Paramètres :
-- Ajoutez, modifiez et réorganisez vos moteurs de recherche favoris
-- Attribuez une couleur de thème à chaque moteur
-- Changez le raccourci de déclenchement selon votre façon de travailler
-- Changez la langue de l'interface
+Dans les paramètres TapTap, vous pouvez :
+- ajouter, modifier et réorganiser vos moteurs
+- attribuer une couleur à chaque moteur
+- modifier votre raccourci
+- changer la langue de l’interface
 
-Un interrupteur « Nouvel onglet » se trouve en bas de la fenêtre : choisissez
-d'ouvrir les résultats dans l'onglet actuel ou dans un nouvel onglet.
+Depuis la fenêtre TapTap, vous pouvez également choisir d’ouvrir les résultats dans l’onglet actuel ou dans un nouvel onglet.
 
 
 CONFIDENTIALITÉ
 
-Cette extension utilise uniquement l'autorisation storage pour enregistrer
-vos préférences. Elle ne collecte, ne transmet et ne partage
-aucune donnée personnelle. Vos recherches vont directement au moteur choisi.
+TapTap utilise l’autorisation storage pour enregistrer vos paramètres et votre historique de recherche. L’historique et les notes restent sur votre appareil. Les paramètres sont conservés dans Chrome et, si la synchronisation Chrome est activée, ils sont synchronisés entre vos appareils via votre propre compte Google.
 
-Ces préférences sont enregistrées dans le stockage sync de Chrome : si la
-synchronisation Chrome est activée, elles circulent entre vos propres appareils
-via votre compte Google. C'est la synchronisation de Chrome, pas un serveur
-TapTap — TapTap n'a aucun serveur.
+TapTap n’a pas de serveur : rien n’est envoyé au développeur. Vos recherches sont envoyées directement au moteur que vous choisissez. Lorsque vous enregistrez une note, ses images sont téléchargées depuis les sites qui les hébergent.
 
-Code source : github.com/hyrocket/quick-search-popup
+Code source :
+github.com/hyrocket/quick-search-popup
 
 
 ASSISTANCE
 
-Un bug ? Un moteur manquant ? Une idée pour l'améliorer ?
-Je veux tout entendre — les suggestions autant que les bugs.
+Un bug ? Un moteur de recherche manquant ? Une idée pour améliorer TapTap ?
+
+Vos suggestions sont les bienvenues :
 github.com/hyrocket/quick-search-popup/issues
