@@ -1113,7 +1113,7 @@ function defaultEngines() {
 
 function loadAll() {
   chrome.storage.sync.get([K_LANG, K_ENGS, K_LAST, K_SHORTCUT, K_APPEARANCE], (res) => {
-    state.lang = (LANG_CODES.includes(res?.[K_LANG]) ? res[K_LANG] : "en"); // 기본 영어
+    state.lang = LANG_CODES.includes(res?.[K_LANG]) ? res[K_LANG] : guessDefaultLang(); // 고른 적 없으면 브라우저 언어 (팝업·노트와 같게)
     let engs = res?.[K_ENGS];
     state.engines = normalizeEngines(Array.isArray(engs) && engs.length ? engs : defaultEngines());
     state.lastEngineId = res?.[K_LAST] || state.engines[0]?.id || "google";
