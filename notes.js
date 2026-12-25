@@ -344,7 +344,8 @@ function startRename(el, id) {
     if (e.key === "Enter") { e.preventDefault(); finish(true); }
     if (e.key === "Escape") { e.preventDefault(); finish(false); }
   });
-  input.addEventListener("blur", () => finish(true));
+  // 바로 finish 하면 목록을 다시 그려서, blur 를 일으킨 클릭(다른 폴더 누르기)이 사라진다 → 클릭이 끝난 뒤에
+  input.addEventListener("blur", () => setTimeout(() => finish(true), 200));
   input.addEventListener("click", (e) => e.stopPropagation());
 }
 
