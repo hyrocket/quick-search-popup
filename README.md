@@ -32,7 +32,7 @@ Press **Shift** twice quickly → search overlay appears → type → **Enter**
 | ⌨️ **Custom shortcut** | Double-tap or combo (Ctrl+Shift+S etc.) with conflict detection |
 | 🌙 **Dark mode** | Follows browser dark mode automatically |
 | 🌐 **13 languages** | KR, EN, JA, ZH, ES, FR, DE, RU, VI, MS, TH, ID |
-| 🔒 **Zero tracking** | 100% local storage. No servers, no analytics |
+| 🔒 **Zero tracking** | Search history stays on your device. Settings use Chrome sync. No servers, no analytics |
 
 ---
 

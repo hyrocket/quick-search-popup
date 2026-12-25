@@ -28,14 +28,15 @@
   <h1>⚡ Privacy Policy</h1>
   <div class="badge">TapTap - Quick Search</div>
 
-  <p>Last updated: October 2026</p>
+  <p>Last updated: December 2026</p>
 
   <h2>Overview</h2>
   <p>
     TapTap - Quick Search is a browser extension that provides an instant search overlay
     on any webpage. We are committed to protecting your privacy.
-    <strong>This extension does not collect or transmit any personal data.</strong>
-    Anything it saves stays on your device.
+    <strong>We do not collect any personal data, and we have no servers.</strong>
+    Your search history and notes stay on your device. Your settings are saved with
+    Chrome's sync storage, as described below.
   </p>
 
   <h2>Data We Do NOT Collect</h2>
@@ -49,22 +50,34 @@
         the <strong>Note</strong> button, which stays on your device (see below)</li>
   </ul>
 
-  <h2>Local Storage Only</h2>
+  <h2>Settings (Synced by Chrome)</h2>
   <p>
-    The extension uses Chrome's <code>storage</code> API to save your preferences
-    <strong>locally on your device only</strong>. This includes:
+    The extension saves your settings with Chrome's <code>storage.sync</code> API:
   </p>
   <ul>
     <li>Selected search engines and their order</li>
     <li>UI language preference</li>
     <li>Color theme settings</li>
     <li>Keyboard shortcut configuration</li>
-    <li>Recent search history (stored locally, never transmitted)</li>
-    <li>New tab preference</li>
+    <li>New tab preference and the last search engine you used</li>
+    <li>Whether you have closed the welcome card</li>
   </ul>
   <p>
-    This data never leaves your device and is never sent to any server,
-    including ours.
+    If Chrome sync is turned on, Chrome stores these settings in your own Google account
+    and copies them to the other computers where you are signed in. If Chrome sync is off,
+    they stay on your device. This is Chrome's own sync, not a TapTap server: we have no
+    server and cannot see your settings.
+  </p>
+
+  <h2>Search History (On Your Device Only)</h2>
+  <p>
+    Your recent searches in the popup (up to 30) are saved
+    <strong>on your device only</strong> and are not synced between devices.
+    You can delete them at any time with the Clear button in the history list.
+  </p>
+  <p>
+    Version 1.4.9 and earlier kept this history in Chrome's sync storage. When the extension
+    updates, it moves that history to your device and removes it from sync storage.
   </p>
 
   <h2>Notes</h2>
@@ -101,8 +114,8 @@
   <p>The extension requests the following permissions:</p>
   <ul>
     <li>
-      <strong>storage</strong> — Used solely to save your preferences locally.
-      No data is transmitted externally.
+      <strong>storage</strong> — Used solely to save your settings, recent searches
+      and note options, as described above. Nothing is sent to us.
     </li>
     <li>
       <strong>Host permissions (&lt;all_urls&gt;)</strong> — Required to display

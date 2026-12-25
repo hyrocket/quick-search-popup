@@ -1,6 +1,7 @@
 importScripts("notes-db.js");   // 노트 저장소 (IndexedDB)
 
 const K_NEWTAB = "shiftsearch:openInNewTab";
+const K_HISTORY = "shiftsearch:history";
 
 chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   if (msg && msg.type === "OPEN_OPTIONS") {
@@ -150,6 +151,30 @@ function bufToBase64(buf) {
   }
   return btoa(bin);
 }
+
+/* 검색 기록은 이 기기(storage.local)에만 둔다.
+   v1.4.9 까지는 storage.sync 에 저장해서 크롬 동기화를 켠 사용자의 검색어가 구글 계정으로 올라갔다.
+   남아 있는 옛 기록을 이 기기로 옮기고 sync 에서 지운다. local 저장이 확인된 뒤에만 지운다.
+   브라우저 시작 때도 보는 이유: 아직 옛 버전인 다른 기기가 뒤늦게 올린 기록까지 치우기 위해서. */
+const HISTORY_MAX = 30;   // content.js 의 MAX_HISTORY 와 같게
+
+async function moveHistoryToLocal() {
+  try {
+    const old = (await chrome.storage.sync.get(K_HISTORY))[K_HISTORY];
+    if (old === undefined) return;
+    if (Array.isArray(old) && old.length) {
+      const cur = (await chrome.storage.local.get(K_HISTORY))[K_HISTORY];
+      const merged = [...new Set([...(Array.isArray(cur) ? cur : []), ...old])]
+        .filter(h => typeof h === "string").slice(0, HISTORY_MAX);
+      await chrome.storage.local.set({ [K_HISTORY]: merged });
+    }
+    await chrome.storage.sync.remove(K_HISTORY);
+  } catch (e) {
+    console.warn("[QuickSearch] history move failed:", e?.message || e);   // 다음 시작 때 다시 시도
+  }
+}
+chrome.runtime.onInstalled.addListener(moveHistoryToLocal);
+chrome.runtime.onStartup.addListener(moveHistoryToLocal);
 
 /* 신규 설치 기본값: 새 탭에서 열기.
    content.js 의 폴백을 바꾸면 "한 번도 토글한 적 없는" 기존 사용자까지

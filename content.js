@@ -11,7 +11,7 @@ const K_LANG    = "shiftsearch:lang";
 const K_NEWTAB  = "shiftsearch:openInNewTab";
 const K_ENGS    = "shiftsearch:engines";
 const K_LAST    = "shiftsearch:lastEngineId";
-const K_HISTORY = "shiftsearch:history";
+const K_HISTORY = "shiftsearch:history";   // storage.local 전용 — sync 에 쓰지 말 것 (기기 밖으로 나간다)
 const K_SHORTCUT= "shiftsearch:shortcut";   // { type:"double", key:"Shift" } | { type:"single", key:"Ctrl+Space" }
 const K_APPEARANCE = "shiftsearch:appearance"; // { theme, autoDark, engineTint, font }
 // 툴바 아이콘 팝업(popup.js)이 "이 탭에서 팝업을 열어라"를 적는 자리 — storage.local.
@@ -39,8 +39,7 @@ const LEGACY_K_COLORMAP = "shiftsearch:engineColorMap";
 
 const MAX_HISTORY = 30;
 // 드래그로 문단을 통째로 잡아도 안전한 상한.
-// 안 자르면 ① 검색 URL 이 414 로 거부되고 ② history 키가 sync 8KB 를 넘겨
-// set 이 조용히 실패한다(검색 기록이 통째로 멈춤).
+// 안 자르면 검색 URL 이 414 로 거부된다.
 //
 // 상한은 "글자 수"가 아니라 **인코딩 후 URL 길이**로 잡는다.
 // 한글 1자는 encodeURIComponent 에서 9자(%XX%XX%XX)가 되므로
@@ -48,7 +47,6 @@ const MAX_HISTORY = 30;
 // 넉넉한 쪽으로 최대한 — 자를 수 있는 만큼이 아니라 넣을 수 있는 만큼 넣는다.
 const SAFE_URL_LEN = 2000;        // 전체 URL 상한. Google 이 ~2048 에서 414 를 낸다
 const HARD_QUERY_CHARS = 8000;    // 축소 루프에 들어가기 전 바운드 (기사 통째 드래그 대비)
-const HISTORY_QUOTA_BYTES = 7500; // sync 는 키당 8192 - 키 이름/오버헤드 여유
 
 // =======================
 // Languages
@@ -502,6 +500,9 @@ function withMyTabId(cb) {
 }
 
 chrome.storage?.local?.onChanged?.addListener((changes) => {
+  // 검색 기록은 이 기기에만 둔다 (다른 탭에서 검색·지우기 한 것 반영)
+  if (changes[K_HISTORY]) state.history = changes[K_HISTORY].newValue || [];
+
   const req = changes[K_OPENREQ]?.newValue;
   if (!req || !extAlive()) return;
   // 이 요청은 모든 탭의 content script 에 전달된다. 보이지 않는 탭은 대상일 리 없으니
@@ -523,7 +524,6 @@ chrome.storage?.sync?.onChanged?.addListener((changes) => {
   if (changes[K_LANG])     { state.lang       = normalizeLang(changes[K_LANG].newValue); }
   if (changes[K_NEWTAB])   { state.openInNewTab = !!changes[K_NEWTAB].newValue; }
   if (changes[K_LAST])     { state.lastEngineId = changes[K_LAST].newValue || state.engines[0]?.id; }
-  if (changes[K_HISTORY])  { state.history    = changes[K_HISTORY].newValue || []; }
   if (changes[K_SHORTCUT]) { state.shortcut   = changes[K_SHORTCUT].newValue || { type:"double", key:"Shift" }; }
   if (changes[K_APPEARANCE]) {
     state.appearance = normalizeAppearance(changes[K_APPEARANCE].newValue);
@@ -626,10 +626,8 @@ function addToHistory(q) {
   if (!q || q.length < 2) return;
   const item = capQuery(q);
   const list = [item, ...state.history.filter(h => h !== item)].slice(0, MAX_HISTORY);
-  // 한 항목이 짧아도 30개가 쌓이면 8KB 를 넘을 수 있다 — 들어갈 만큼만 남긴다
-  while (list.length > 1 && utf8Len(JSON.stringify(list)) > HISTORY_QUOTA_BYTES) list.pop();
   state.history = list;
-  chrome.storage?.sync?.set?.({ [K_HISTORY]: list }, () => {
+  chrome.storage?.local?.set?.({ [K_HISTORY]: list }, () => {
     const err = chrome.runtime?.lastError;
     if (err) console.warn("[QuickSearch] history save failed:", err.message);
   });
@@ -672,14 +670,9 @@ function capQuery(str) {
   return out;
 }
 
-function utf8Len(str) {
-  try { return new TextEncoder().encode(str).length; }
-  catch { return str.length * 3; }
-}
-
 function clearHistory() {
   state.history = [];
-  chrome.storage?.sync?.set?.({ [K_HISTORY]: [] });
+  chrome.storage?.local?.set?.({ [K_HISTORY]: [] });
 }
 
 // =======================
@@ -2319,8 +2312,15 @@ function normalizeLang(v) {
 }
 
 function loadAll(cb) {
+  // 검색 기록만 storage.local 에 있다 (기기 밖으로 보내지 않는다)
+  chrome.storage?.local?.get?.([K_HISTORY], (loc) => {
+    loadSettings(Array.isArray(loc?.[K_HISTORY]) ? loc[K_HISTORY] : [], cb);
+  });
+}
+
+function loadSettings(history, cb) {
   chrome.storage?.sync?.get?.(
-    [K_LANG, K_NEWTAB, K_ENGS, K_LAST, K_HISTORY, K_SHORTCUT, K_APPEARANCE, "shiftsearch:engineColorMap"],
+    [K_LANG, K_NEWTAB, K_ENGS, K_LAST, K_SHORTCUT, K_APPEARANCE, "shiftsearch:engineColorMap"],
     (res) => {
       const lang = normalizeLang(res?.[K_LANG]);
       // 폴백 false 는 "저장된 적 없는 기존 사용자"용이다. 여기를 true 로 바꾸면
@@ -2328,7 +2328,6 @@ function loadAll(cb) {
       // 신규 설치 기본값은 background.js 의 onInstalled 가 실제 값으로 써둔다.
       const openInNewTab = typeof res?.[K_NEWTAB] === "boolean" ? res[K_NEWTAB] : false;
       let engines = normalizeEngines(migrateIfNeeded(res));
-      const history = Array.isArray(res?.[K_HISTORY]) ? res[K_HISTORY] : [];
       const shortcut = res?.[K_SHORTCUT] || { type:"double", key:"Shift" };
       const appearance = normalizeAppearance(res?.[K_APPEARANCE]);
 
